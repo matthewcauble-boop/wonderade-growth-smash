@@ -1,7 +1,7 @@
 ---
 title: "Protein for Kids: How Much They Need by Age"
 slug: protein-for-kids
-description: "A 6-year-old needs about 19 grams of protein a day, and most American kids eat far more. The chart by age, the best foods, and what extra protein can't do."
+description: "A 6-year-old needs about 19 grams of protein a day, and most American kids eat far more. The chart by age, best foods, and what extra protein can't do."
 keywords: ["protein for kids", "how much protein do kids need", "how much protein does a child need", "protein for toddlers", "does protein help kids grow", "high protein foods for kids"]
 date: 2026-12-07
 status: published

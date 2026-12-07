@@ -1,7 +1,7 @@
 ---
-title: "What to Give a Kid Who Won't Eat When They're Sick"
+title: "Sick Kid Not Eating? What to Give Them and When to Worry"
 slug: what-to-give-a-sick-kid-who-wont-eat
-description: "Why appetite shuts off when a kid is sick, why fluids beat food for a few days, what to offer in what order, and the signs that mean call the doctor."
+description: "It's normal for a sick child to stop eating for a few days. Why fluids matter more than food, what to offer first, and the signs that mean call the doctor."
 keywords: ["what to give sick kid who won't eat", "child sick not eating", "what to feed a sick toddler", "sick kid won't eat or drink", "fluids for sick child"]
 date: 2026-09-14
 status: published

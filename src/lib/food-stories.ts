@@ -53,7 +53,7 @@ const META: EpisodeMeta[] = [
     {
         num: "01",
         slug: "do-carrots-give-you-night-vision",
-        seoTitle: "Do Carrots Give You Night Vision? The WWII Story Behind the Myth",
+        seoTitle: "Do Carrots Give You Night Vision? The WWII Myth Explained",
         description:
             "The carrot night-vision myth started in WWII Britain, when radar needed a cover story. What carrots really do for eyes, and why the first carrots were purple.",
         kind: "Why does...?",
@@ -145,9 +145,9 @@ const META: EpisodeMeta[] = [
     {
         num: "04",
         slug: "are-bananas-radioactive",
-        seoTitle: "Are Bananas Radioactive? The Banana Equivalent Dose, Explained",
+        seoTitle: "Are Bananas Radioactive? Yes, a Tiny Bit. Here's How Much",
         description:
-            "Bananas contain a tiny amount of radioactive potassium-40, and so do you. Why it's harmless, what the banana equivalent dose is, and which foods have more.",
+            "Bananas carry a trace of potassium-40. One banana is about 0.1 microsieverts; you'd need about 100 to match one day of natural background. Why it's harmless.",
         kind: "Why does...?",
         summary:
             "Yes, a tiny bit. Bananas are rich in potassium, and a small fraction of all potassium is the radioactive form potassium-40. One banana gives about 0.1 microsieverts, and you would need to eat about 100 bananas to match the natural background radiation a person in the United States gets each day. Your body keeps its potassium level steady, so bananas don't build up radiation inside you.",
@@ -179,9 +179,9 @@ const META: EpisodeMeta[] = [
     {
         num: "05",
         slug: "why-do-kids-love-sweet",
-        seoTitle: "Why Do Kids Love Sweet So Much? The Science of the Sweet Tooth",
+        seoTitle: "Why Do Kids Like Sugar More Than Adults? The Science",
         description:
-            "Kids are born liking sweet and prefer it about 50% sweeter than adults. What the bliss point is, why it drops in the teen years, and what shapes it.",
+            "Kids prefer drinks about 50% sweeter than adults do. What the bliss point is, why it drops in the teen years, and what it means at snack time.",
         kind: "Why does...?",
         summary:
             "Babies are born liking sweet tastes, which helps draw them to milk. Children also have a higher \"bliss point\", their favorite level of sweetness. In a 2020 study, kids and teens preferred sugar water about 50% sweeter than adults did. One idea is that growing bodies need lots of energy. Most people's preference settles to adult levels by the late teens, and early tastes can shape later likes.",
@@ -366,9 +366,9 @@ const META: EpisodeMeta[] = [
     {
         num: "11",
         slug: "who-invented-the-juice-box",
-        seoTitle: "Who Invented the Juice Box? The Carton From Sweden",
+        seoTitle: "When Was the Juice Box Invented? Who Made It, and How",
         description:
-            "The juice box traces back to a paper carton invented in 1940s Sweden. Erik Wallenberg's tetrahedron, the Tetra Brik, and how boxes reached US lunchboxes.",
+            "The juice box began as a paper carton in 1940s Sweden: Erik Wallenberg's pyramid in 1952, the Tetra Brik in 1963, then US lunchboxes in the early 1980s.",
         kind: "Food brand history",
         summary:
             "The juice box started in Sweden. In the 1940s Ruben Rausing wanted a cheap paper carton for milk, and young lab assistant Erik Wallenberg came up with a one-piece tetrahedron. Wallenberg's name wasn't on the patent, but he received a major Swedish engineering medal for it in 1991. The brick shape followed in 1963, then germ-free filling meant boxes could sit on a shelf without a fridge. Juice boxes reached the US in the early 1980s.",
@@ -457,9 +457,9 @@ const META: EpisodeMeta[] = [
     {
         num: "14",
         slug: "kool-aid-history-edwin-perkins",
-        seoTitle: "Take the Water Out: How Kool-Aid Became a Powder",
+        seoTitle: "Edwin Perkins and Fruit Smack: How Kool-Aid Was Invented",
         description:
-            "Edwin Perkins turned his bottled Fruit Smack syrup into a powder in 1927 Nebraska. Why he took the water out, and the unproven story behind the spelling.",
+            "In 1927 Nebraska, Edwin Perkins turned his leaky bottled Fruit Smack syrup into a 10-cent powder he called Kool-Ade. How it happened, and the spelling story.",
         kind: "Food brand history",
         summary:
             "Edwin Perkins grew up in Nebraska working in his father's store, where he was fascinated by powdered Jell-O. As an adult in Hastings, he sold a drink syrup called Fruit Smack in glass bottles that were heavy, leaked and broke. In 1927 he took the water out, sold the drink as a powder in paper envelopes, and called it Kool-Ade. A packet cost 10 cents, cut to 5 cents in the Great Depression.",

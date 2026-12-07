@@ -8,7 +8,7 @@ import { GUIDANCE, FDC_URL } from "@/lib/drinks"
 import { articleJsonLd, faqJsonLd, pageMeta } from "@/lib/site"
 
 const PATH = "/juice-box-sugar"
-const TITLE = "Juice Box Sugar: How Much Sugar Is in Kids' Drinks, Compared"
+const TITLE = "How Much Sugar Is in a Juice Box? Kids' Drinks Compared"
 const DESC =
     "Sugar per 8.4 fl oz in apple juice, grape juice, fruit punch, milk, chocolate milk and more, in grams and teaspoons, next to the AAP and AHA guidance for kids."
 

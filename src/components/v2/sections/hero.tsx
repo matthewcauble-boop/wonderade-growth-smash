@@ -93,7 +93,7 @@ export function Hero() {
                                     </svg>
                                 </div>
                                 <span className="font-sans text-base md:text-lg text-[#374191] font-bold leading-tight mt-0.5">
-                                    <span className="text-[#F57D14] font-black">8 essential nutrients</span> to boost immunity and brain power
+                                    <span className="text-[#F57D14] font-black">11 essential vitamins and minerals</span> to boost immunity and brain power
                                 </span>
                             </li>
                         </ul>

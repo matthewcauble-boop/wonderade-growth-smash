@@ -21,7 +21,7 @@ export type NutrientRow = { name: string; amount: string; dv?: string; indent?: 
 
 // Per box, from the 2026-04-02 panel.
 export const NUTRITION: NutrientRow[] = [
-    { name: "Calories", amount: "70" },
+    { name: "Calories", amount: "60" },
     { name: "Total Fat", amount: "1 g", dv: "1%" },
     { name: "Saturated Fat", amount: "1 g", dv: "5%", indent: true },
     { name: "Trans Fat", amount: "0 g", indent: true },
@@ -49,7 +49,7 @@ export const HEADLINE_FACTS = [
     "8 g protein",
     "3 g total sugar, 0 g added sugar",
     "4 g fiber",
-    "70 calories",
+    "60 calories",
     "80% DV vitamin C",
     "25% DV calcium",
 ]
@@ -68,7 +68,7 @@ export const APPLE_JUICE_REF = {
     source: "USDA FoodData Central #173933 (100% apple juice, unsweetened), scaled to the same 8.4 fl oz serving",
     url: "https://fdc.nal.usda.gov/",
     rows: [
-        { name: "Calories", wonderade: "70", juice: "about 110" },
+        { name: "Calories", wonderade: "60", juice: "about 110" },
         { name: "Total sugars", wonderade: "3 g", juice: "about 24 g" },
         { name: "Added sugars", wonderade: "0 g", juice: "0 g" },
         { name: "Protein", wonderade: "8 g", juice: "less than 1 g" },

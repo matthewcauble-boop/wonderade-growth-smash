@@ -9,7 +9,7 @@ import { CLEAN_LABEL, FLAVORS, PRODUCT_FAQ, breadcrumbJsonLd, faqJsonLd, pageMet
 export const metadata = pageMeta({
     title: "Wonderade Nutrition Facts: 8g Protein, 3g Sugar, 4g Fiber",
     description:
-        "Full Wonderade nutrition facts per box: 70 calories, 8 g protein, 3 g total sugar (0 g added), 4 g fiber, 80% DV vitamin C, 25% DV calcium. Compared with apple juice.",
+        "Full Wonderade nutrition facts per box: 60 calories, 8 g protein, 3 g total sugar (0 g added), 4 g fiber, 80% DV vitamin C, 25% DV calcium. Compared with apple juice.",
     path: "/nutrition",
 })
 
@@ -30,7 +30,7 @@ export default function NutritionPage() {
                             Wonderade nutrition facts
                         </h1>
                         <p className="mt-4 text-lg text-[#374191]">
-                            One box of Wonderade has 70 calories, 8 grams of protein, 3 grams of total sugar with 0 grams added,
+                            One box of Wonderade has 60 calories, 8 grams of protein, 3 grams of total sugar with 0 grams added,
                             and 4 grams of fiber. Both flavors,{" "}
                             {FLAVORS.map((f, i) => (
                                 <span key={f.slug}>

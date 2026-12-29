@@ -39,7 +39,7 @@ const GROUPS: { heading: string; items: { question: string; answer: string }[] }
             ...PRODUCT_FAQ.filter((q) => !q.question.startsWith("Where can I buy")),
             {
                 question: "How many calories are in a box?",
-                answer: "70 calories per box.",
+                answer: "60 calories per box.",
             },
             {
                 question: "What vitamins and minerals does it have?",

@@ -52,7 +52,7 @@ Two spoonfuls every ten minutes is 12 spoonfuls an hour, roughly 2 ounces. Over 
 - **Not much sugar.** A big sugar hit on an empty, irritated stomach tends to come back up.
 - **A taste they already accept.** A sick kid is not trying new things.
 
-This is the slot Wonderade fits. Each box has **500 mg of potassium, 8 grams of protein, and only 3 grams of sugar** in 70 calories of fluid, in a juice most kids already want. It's not an oral rehydration solution and it's not medicine. It's the drink for day two, when they're keeping things down and still won't touch the toast.
+This is the slot Wonderade fits. Each box has **500 mg of potassium, 8 grams of protein, and only 3 grams of sugar** in 60 calories of fluid, in a juice most kids already want. It's not an oral rehydration solution and it's not medicine. It's the drink for day two, when they're keeping things down and still won't touch the toast.
 
 The full nutrition panel is [here](https://wonderade.us/#compare).
 

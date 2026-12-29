@@ -20,7 +20,7 @@ export type DrinkRow = {
 
 export const WONDERADE_ROW: DrinkRow = {
     name: "Wonderade (either flavor)",
-    calories: "70",
+    calories: "60",
     sugar: "3 g",
     addedSugar: "0 g",
     protein: "8 g",

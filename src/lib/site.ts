@@ -233,7 +233,7 @@ export function faqJsonLd(faq: { question: string; answer: string }[]) {
 // Page metadata. Next.js replaces (does not merge) openGraph/twitter objects from the root layout, so every page builds
 // its full set here: one canonical, og:url that matches it, and an image on every share card.
 // ---------------------------------------------------------------------------------------------------------------
-export const DEFAULT_OG_IMAGE = { url: "/og.png", width: 1200, height: 630, alt: "Wonderade Major Orange and Princess Punch juice boxes" }
+export const DEFAULT_OG_IMAGE = { url: "/og-2026-12.png", width: 1200, height: 630, alt: "Wonderade Major Orange and Princess Punch juice boxes" }
 
 export function pageMeta(opts: {
     title: string
@@ -427,6 +427,6 @@ export function articleJsonLd(a: { headline: string; description: string; path: 
         author: { "@type": "Organization", "@id": `${SITE}/#organization`, name: BRAND, url: SITE },
         publisher: { "@type": "Organization", "@id": `${SITE}/#organization`, name: BRAND, logo: { "@type": "ImageObject", url: LOGO } },
         mainEntityOfPage: `${SITE}${a.path}`,
-        image: [`${SITE}${a.image ?? "/og.png"}`],
+        image: [`${SITE}${a.image ?? "/og-2026-12.png"}`],
     }
 }

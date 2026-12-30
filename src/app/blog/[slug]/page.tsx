@@ -51,7 +51,7 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
     author: { "@type": "Organization", name: "Wonderade", url: SITE },
     publisher: { "@type": "Organization", "@id": `${SITE}/#organization`, name: "Wonderade", url: SITE, logo: { "@type": "ImageObject", url: LOGO } },
     mainEntityOfPage: `${SITE}/blog/${post.slug}`,
-    image: [`${SITE}/og.png`],
+    image: [`${SITE}/og-2026-12.png`],
     wordCount: post.wordCount,
   };
   const faq =

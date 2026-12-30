@@ -40,13 +40,13 @@ export const metadata: Metadata = {
     title: TITLE,
     description: DESC,
     locale: "en_US",
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Wonderade Major Orange and Princess Punch juice boxes" }],
+    images: [{ url: "/og-2026-12.png", width: 1200, height: 630, alt: "Wonderade Major Orange and Princess Punch juice boxes" }],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESC,
-    images: [{ url: "/og.png", alt: "Wonderade Major Orange and Princess Punch juice boxes" }],
+    images: [{ url: "/og-2026-12.png", alt: "Wonderade Major Orange and Princess Punch juice boxes" }],
   },
 };
 

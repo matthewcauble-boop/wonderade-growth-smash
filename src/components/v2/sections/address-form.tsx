@@ -11,7 +11,10 @@ const libraries = ["places"];
 export function AddressForm() {
     const searchParams = useSearchParams()
     const router = useRouter()
-    const email = searchParams ? searchParams.get("email") : ""
+    // homepage signups arrive with ?email=; people from blog posts, Food Stories and the footer don't, so ask them here
+    const emailParam = (searchParams ? searchParams.get("email") : "") || ""
+    const [typedEmail, setTypedEmail] = useState("")
+    const email = emailParam || typedEmail.trim()
     
     const [firstName, setFirstName] = useState("")
     const [lastName, setLastName] = useState("")
@@ -129,8 +132,8 @@ export function AddressForm() {
     const confirmAddress = async (e: React.FormEvent) => {
         e.preventDefault();
         
-        if (!email) {
-            setErrorMessage("Session expired. Please return to the homepage to claim your sample.");
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            setErrorMessage("Please enter a valid email.");
             setStatus("error");
             return;
         }
@@ -207,13 +210,29 @@ export function AddressForm() {
 
     return (
         <div className="flex flex-col border-4 border-[#374191] bg-white p-6 shadow-[12px_12px_0px_#374191] md:p-10 rounded-3xl w-full">
-            <h2 className="mb-2 font-serif text-4xl text-[#374191]">Step 2: Shipping</h2>
+            <h2 className="mb-2 font-serif text-4xl text-[#374191]">{emailParam ? "Step 2: Shipping" : "Claim Your Free Sample"}</h2>
             <p className="mb-8 font-mono text-sm uppercase text-[#374191]/60 tracking-widest font-bold">
                 Where should we send your sample?
             </p>
 
             <form onSubmit={confirmAddress} className="flex flex-col gap-4">
                 
+                {/* Email, only when the homepage form didn't already collect it */}
+                {!emailParam && (
+                    <div className="flex border-2 border-[#374191] bg-white shadow-[4px_4px_0px_#374191] rounded-xl overflow-hidden focus-within:-translate-y-0.5 transition-transform">
+                        <input
+                            required
+                            type="email"
+                            autoComplete="email"
+                            placeholder="ENTER YOUR EMAIL"
+                            aria-label="Email"
+                            value={typedEmail}
+                            onChange={(e) => setTypedEmail(e.target.value)}
+                            className="w-full px-4 py-4 font-mono text-sm font-bold uppercase tracking-widest outline-none placeholder:text-[#374191]/40 text-[#374191]"
+                        />
+                    </div>
+                )}
+
                 {/* Names */}
                 <div className="flex flex-col md:flex-row gap-4">
                     <div className="flex-1 flex border-2 border-[#374191] bg-white shadow-[4px_4px_0px_#374191] rounded-xl overflow-hidden focus-within:-translate-y-0.5 transition-transform">

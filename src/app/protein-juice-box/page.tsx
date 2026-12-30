@@ -44,7 +44,7 @@ export default function ProteinJuiceBoxPage() {
         author: { "@type": "Organization", "@id": `${SITE}/#organization`, name: "Wonderade" },
         publisher: { "@type": "Organization", "@id": `${SITE}/#organization`, name: "Wonderade", logo: { "@type": "ImageObject", url: LOGO } },
         mainEntityOfPage: `${SITE}${PATH}`,
-        image: [`${SITE}/og.png`],
+        image: [`${SITE}/og-2026-12.png`],
     }
     return (
         <>

@@ -2,13 +2,11 @@ import type { Metadata } from "next"
 
 // One source of truth for brand facts used by metadata, JSON-LD, llms.txt, the flavor pages and /nutrition.
 //
-// NUTRITION SOURCE: the Nutrition Facts panels dated 2026-04-02 (identical for both flavors), in the ops vault at
-// packaging/WND-001-fruit-punch/nutrition-facts/ and packaging/WND-002-orange/nutrition-facts/.
-// Those panels predate the 2026-04-28 formula revision. Re-check every number here against the new panel before it
-// prints, and update this file only (everything else reads from it).
+// NUTRITION SOURCE: the Nutrition Facts panels on the REV C 4-pack artwork (Extra Good Studio, 2026-11-09), in the ops vault
+// at packaging/secondary/2026-11-09-zelek-REV-C/. The two flavors differ slightly. Update this file when a new panel prints.
 //
-// Zinc: the panel prints 3 mg = 30% DV, but 3 / 11 mg (the FDA Daily Value) = 27%, which FDA rounding (nearest 5%
-// between 10% and 50%) makes 25%. Until the label is corrected we publish zinc in milligrams only, no %DV.
+// Vitamin D: the artwork prints "2.5mg"; the correct unit is mcg (2.5 mg would be 125 times the FDA Daily Value).
+// Calcium: shown in the panel only. Keep it out of headlines and claims until the calcium in the formula is confirmed.
 
 export const SITE = "https://www.wonderade.us"
 export const BRAND = "Wonderade"
@@ -17,41 +15,45 @@ export const TAGLINE = "The juice you wish you had when you were growing up."
 export const YOUTUBE = "https://www.youtube.com/@wonderadeusa"
 export const LOGO = `${SITE}/wonderade-logo.png`
 
-export type NutrientRow = { name: string; amount: string; dv?: string; indent?: boolean }
+// amount / dv = Major Orange. `punch` holds Princess Punch where its panel is different.
+export type NutrientRow = { name: string; amount: string; dv?: string; indent?: boolean; punch?: { amount: string; dv?: string } }
 
-// Per box, from the 2026-04-02 panel.
 export const NUTRITION: NutrientRow[] = [
-    { name: "Calories", amount: "60" },
-    { name: "Total Fat", amount: "1 g", dv: "1%" },
-    { name: "Saturated Fat", amount: "1 g", dv: "5%", indent: true },
+    { name: "Calories", amount: "60", punch: { amount: "50" } },
+    { name: "Total Fat", amount: "0 g", dv: "0%" },
+    { name: "Saturated Fat", amount: "0 g", dv: "0%", indent: true },
     { name: "Trans Fat", amount: "0 g", indent: true },
     { name: "Cholesterol", amount: "0 mg", dv: "0%" },
-    { name: "Sodium", amount: "70 mg", dv: "3%" },
-    { name: "Total Carbohydrate", amount: "9 g", dv: "3%" },
-    { name: "Dietary Fiber", amount: "4 g", dv: "15%", indent: true },
+    { name: "Sodium", amount: "70 mg", dv: "3%", punch: { amount: "65 mg", dv: "3%" } },
+    { name: "Total Carbohydrate", amount: "8 g", dv: "3%", punch: { amount: "7 g", dv: "3%" } },
+    { name: "Dietary Fiber", amount: "4 g", dv: "14%", indent: true, punch: { amount: "4 g", dv: "15%" } },
     { name: "Total Sugars", amount: "3 g", indent: true },
     { name: "Includes Added Sugars", amount: "0 g", dv: "0%", indent: true },
-    { name: "Protein", amount: "8 g" },
-    { name: "Vitamin D", amount: "2.6 mcg", dv: "15%" },
-    { name: "Calcium", amount: "300 mg", dv: "25%" },
-    { name: "Iron", amount: "0.3 mg", dv: "2%" },
-    { name: "Potassium", amount: "500 mg", dv: "10%" },
+    { name: "Protein", amount: "8 g", dv: "5%" },
+    { name: "Vitamin D", amount: "2.5 mcg", dv: "15%" },
+    { name: "Calcium", amount: "290 mg", dv: "20%" },
+    { name: "Iron", amount: "0.2 mg", dv: "2%", punch: { amount: "0.3 mg", dv: "2%" } },
+    { name: "Potassium", amount: "490 mg", dv: "10%", punch: { amount: "500 mg", dv: "10%" } },
     { name: "Vitamin A", amount: "150 mcg RAE", dv: "15%" },
-    { name: "Vitamin C", amount: "72 mg", dv: "80%" },
-    { name: "Riboflavin (B2)", amount: "0.41 mg", dv: "30%" },
-    { name: "Vitamin B12", amount: "1.21 mcg", dv: "50%" },
+    { name: "Vitamin C", amount: "70 mg", dv: "80%", punch: { amount: "72 mg", dv: "80%" } },
+    { name: "Riboflavin (B2)", amount: "0.4 mg", dv: "30%" },
+    { name: "Vitamin B12", amount: "1.2 mcg", dv: "50%" },
     { name: "Phosphorus", amount: "250 mg", dv: "20%" },
-    { name: "Magnesium", amount: "30 mg", dv: "8%" },
-    { name: "Zinc", amount: "3 mg" },
+    { name: "Magnesium", amount: "40 mg", dv: "10%" },
+    { name: "Zinc", amount: "3 mg", dv: "25%" },
 ]
 
+/** The panel for one flavor. */
+export const nutritionFor = (slug: string): NutrientRow[] =>
+    NUTRITION.map((n) => (slug === "princess-punch" && n.punch ? { ...n, ...n.punch } : n))
+
 export const HEADLINE_FACTS = [
+    "11 essential vitamins and minerals",
     "8 g protein",
     "3 g total sugar, 0 g added sugar",
     "4 g fiber",
-    "60 calories",
+    "50 to 60 calories",
     "80% DV vitamin C",
-    "25% DV calcium",
 ]
 
 export const CLEAN_LABEL = [
@@ -65,16 +67,16 @@ export const CLEAN_LABEL = [
 // added ascorbic acid" (per 100 g: 46 kcal, 9.62 g sugars, 0.1 g protein, 0.2 g fiber, 8 mg calcium, 101 mg potassium),
 // scaled to 248 g, the same serving as one Wonderade box. Rounded the way a label would round.
 export const APPLE_JUICE_REF = {
-    source: "USDA FoodData Central #173933 (100% apple juice, unsweetened), scaled to the same 8.4 fl oz serving",
+    source: "USDA FoodData Central #173933 (100% apple juice, unsweetened), scaled to the same 8.11 fl oz serving",
     url: "https://fdc.nal.usda.gov/",
     rows: [
-        { name: "Calories", wonderade: "60", juice: "about 110" },
+        { name: "Calories", wonderade: "50 to 60", juice: "about 110" },
         { name: "Total sugars", wonderade: "3 g", juice: "about 24 g" },
         { name: "Added sugars", wonderade: "0 g", juice: "0 g" },
         { name: "Protein", wonderade: "8 g", juice: "less than 1 g" },
         { name: "Fiber", wonderade: "4 g", juice: "less than 1 g" },
-        { name: "Calcium", wonderade: "300 mg", juice: "about 20 mg" },
-        { name: "Potassium", wonderade: "500 mg", juice: "about 250 mg" },
+        { name: "Calcium", wonderade: "290 mg", juice: "about 20 mg" },
+        { name: "Potassium", wonderade: "490 to 500 mg", juice: "about 250 mg" },
     ],
 }
 
@@ -192,9 +194,9 @@ export function productJsonLd(f: Flavor) {
         brand: { "@type": "Brand", name: BRAND },
         manufacturer: { "@id": `${SITE}/#organization` },
         ...(offerJsonLd() ? { offers: offerJsonLd() } : {}),
-        size: "8.4 fl oz (248 mL) box",
+        size: "8.11 fl oz (240 mL) box",
         audience: { "@type": "PeopleAudience", audienceType: "Children" },
-        additionalProperty: NUTRITION.filter((n) => !n.name.startsWith("Includes")).map((n) => ({
+        additionalProperty: nutritionFor(f.slug).filter((n) => !n.name.startsWith("Includes")).map((n) => ({
             "@type": "PropertyValue",
             name: n.name,
             value: n.dv ? `${n.amount} (${n.dv} DV)` : n.amount,

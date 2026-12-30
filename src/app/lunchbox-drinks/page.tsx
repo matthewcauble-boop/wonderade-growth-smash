@@ -29,7 +29,7 @@ const FAQ = [
     },
     {
         question: "Is Wonderade shelf stable?",
-        answer: "Wonderade comes in a single-serve 8.4 fl oz box made to drink straight from the box. Wonderade is in pre-launch; check the box for storage directions when it ships.",
+        answer: "Wonderade comes in a single-serve 8.11 fl oz box made to drink straight from the box. Wonderade is in pre-launch; check the box for storage directions when it ships.",
     },
 ]
 
@@ -58,7 +58,7 @@ export default function LunchboxDrinksPage() {
                         head={["Drink", "Needs to stay cold?", "Worth knowing"]}
                         rows={[
                             ["Water", "No", "The everyday drink. Freeze a bottle overnight to keep the rest of lunch cool."],
-                            ["Fresh milk", "Yes, pack an ice pack", "About 8 g protein and about 300 mg calcium per 8.4 fl oz."],
+                            ["Fresh milk", "Yes, pack an ice pack", "About 8 g protein and about 300 mg calcium per 8.11 fl oz."],
                             ["Shelf-stable milk box", "Not until opened", "Same nutrition as milk; UHT-processed so it keeps unopened."],
                             ["100% juice box", "Not until opened", "No added sugar, but about 24 g of sugar in apple juice. The AAP limits juice by age."],
                             ["Fruit punch drink", "Not until opened", "Usually most of the sugar is added. Check the Added Sugars line."],
@@ -71,7 +71,7 @@ export default function LunchboxDrinksPage() {
 
                 <Section tone="cream">
                     <H2>The numbers, per serving</H2>
-                    <DrinksTable caption="Lunchbox drinks per 8.4 fl oz" cols={["sugar", "addedSugar", "protein", "calcium"]} />
+                    <DrinksTable caption="Lunchbox drinks per 8.11 fl oz" cols={["sugar", "addedSugar", "protein", "calcium"]} />
                 </Section>
 
                 <Section>

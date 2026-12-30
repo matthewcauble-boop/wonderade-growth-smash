@@ -2,8 +2,8 @@
 // /kids-juice-no-added-sugar).
 //
 // Every non-Wonderade row is a generic USDA FoodData Central (SR Legacy) entry, per 100 g, scaled to 248 g: the same
-// 8.4 fl oz serving as one Wonderade box. Values are rounded and prefixed "about" because brands vary. No brand names.
-// Wonderade figures come from NUTRITION in site.ts (the 2026-04-02 Nutrition Facts panel).
+// 8.11 fl oz serving as one Wonderade box. Values are rounded and prefixed "about" because brands vary. No brand names.
+// Wonderade figures come from NUTRITION in site.ts (the REV C Nutrition Facts panels, 2026-11-09).
 
 export const FDC_URL = "https://fdc.nal.usda.gov/"
 
@@ -20,12 +20,12 @@ export type DrinkRow = {
 
 export const WONDERADE_ROW: DrinkRow = {
     name: "Wonderade (either flavor)",
-    calories: "60",
+    calories: "50 to 60",
     sugar: "3 g",
     addedSugar: "0 g",
     protein: "8 g",
     fiber: "4 g",
-    calcium: "300 mg",
+    calcium: "290 mg",
 }
 
 // Per 100 g (USDA SR Legacy): apple juice 173933: 46 kcal, 9.62 g sugars, 0.1 g protein, 0.2 g fiber, 8 mg Ca.
@@ -73,4 +73,4 @@ export const GUIDANCE = {
 }
 
 export const COMPARISON_NOTE =
-    "Non-Wonderade rows: USDA FoodData Central (SR Legacy) generic entries, scaled from 100 g to 248 g (one 8.4 fl oz serving) and rounded; FDC IDs listed. Brands vary, so check the label on yours. Wonderade figures are from its Nutrition Facts panel."
+    "Non-Wonderade rows: USDA FoodData Central (SR Legacy) generic entries, scaled from 100 g to 248 g (one 8.11 fl oz serving) and rounded; FDC IDs listed. Brands vary, so check the label on yours. Wonderade figures are from its Nutrition Facts panel."

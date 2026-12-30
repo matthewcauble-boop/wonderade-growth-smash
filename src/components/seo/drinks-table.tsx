@@ -12,9 +12,9 @@ const LABELS: Record<Col, string> = {
     calcium: "Calcium",
 }
 
-// Kids' drinks side by side, one 8.4 fl oz serving each. Server-rendered so the numbers are in the HTML.
+// Kids' drinks side by side, one 8.11 fl oz serving each. Server-rendered so the numbers are in the HTML.
 export function DrinksTable({
-    caption = "Kids' drinks compared, per 8.4 fl oz serving",
+    caption = "Kids' drinks compared, per 8.11 fl oz serving",
     cols = ["calories", "sugar", "addedSugar", "protein", "fiber"],
     includeWater = true,
 }: {

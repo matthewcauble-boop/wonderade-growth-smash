@@ -21,11 +21,11 @@ const GROUPS: { heading: string; items: { question: string; answer: string }[] }
             },
             {
                 question: "How big is a box?",
-                answer: "One box is one serving: 8.4 fl oz (248 mL). It is made to drink straight from the box.",
+                answer: "One box is one serving: 8.11 fl oz (240 mL). It is made to drink straight from the box.",
             },
             {
                 question: "What flavors are there?",
-                answer: "Major Orange (orange) and Princess Punch (fruit punch). Both have the same nutrition.",
+                answer: "Major Orange (orange) and Princess Punch (fruit punch). Their nutrition is nearly the same.",
             },
             {
                 question: "Who makes Wonderade?",
@@ -39,11 +39,11 @@ const GROUPS: { heading: string; items: { question: string; answer: string }[] }
             ...PRODUCT_FAQ.filter((q) => !q.question.startsWith("Where can I buy")),
             {
                 question: "How many calories are in a box?",
-                answer: "60 calories per box.",
+                answer: "60 calories in a box of Major Orange and 50 in a box of Princess Punch.",
             },
             {
                 question: "What vitamins and minerals does it have?",
-                answer: "Per box: 80% DV vitamin C, 25% DV calcium, 15% DV vitamin D, 15% DV vitamin A, 50% DV vitamin B12, 30% DV riboflavin, 20% DV phosphorus, 10% DV potassium and 8% DV magnesium, plus 3 mg of zinc.",
+                answer: "Per box: 11 essential vitamins and minerals: 80% DV vitamin C, 50% DV vitamin B12, 30% DV riboflavin, 25% DV zinc, 20% DV calcium, 20% DV phosphorus, 15% DV vitamin A, 15% DV vitamin D, 10% DV magnesium, 10% DV potassium and 2% DV iron.",
             },
         ],
     },

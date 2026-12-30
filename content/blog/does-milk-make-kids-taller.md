@@ -65,7 +65,7 @@ Now notice something about that list. Nothing on it says "must come from a cow."
 
 A lot of kids won't. Preference, allergy, lactose, or just the age-six declaration that milk is "gross." When milk leaves the diet, the protein and calcium numbers usually drop together, and quietly.
 
-We built Wonderade with this exact study in mind. Each box carries **8 grams of protein, 300 mg of calcium (25% of a kid's daily value), and vitamin D**, in a juice a kid actually asks for. The protein isn't milk protein; the box is dairy-free. It delivers the nutrients the research points to, in a format that doesn't come home full.
+We built Wonderade with this exact study in mind. Each box carries **8 grams of protein, 290 mg of calcium (20% of the daily value), and vitamin D**, in a juice a kid actually asks for. The protein isn't milk protein; the box is dairy-free. It delivers the nutrients the research points to, in a format that doesn't come home full.
 
 We want to be plain about one thing: nobody has run the Danish study on Wonderade. It's a juice with the growth nutrients milk is famous for, not a milk substitute with a clinical trial behind it. We think that's the right way to say it, and we'd rather say it that way than the poster way.
 
@@ -86,8 +86,8 @@ The trials that showed a growth effect added roughly one cup (245 mL) a day. The
 Focus on the nutrients milk provides: protein (around 8 g per serving), calcium (around 300 mg), and vitamin D. Fortified alternatives, yogurt, cheese if tolerated, and drinks formulated with those nutrients can cover the gap. Talk to your pediatrician about growth if you're concerned.
 
 **Can Wonderade help my child grow taller?**
-Wonderade provides 8 g of protein, 300 mg of calcium, and vitamin D per box, the nutrients the growth research points to. It has not been studied for height, and no drink changes a child's genetic range. It supports normal growth as part of a healthy diet.
+Wonderade provides 8 g of protein, 290 mg of calcium, and vitamin D per box, the nutrients the growth research points to. It has not been studied for height, and no drink changes a child's genetic range. It supports normal growth as part of a healthy diet.
 
 ---
 
-**Want to see what 8 grams of protein and 300 mg of calcium taste like in a juice box?** We're sending free samples to founding families before launch. [Claim your free sample](https://wonderade.us/claim). No commitment, just first access.
+**Want to see what 8 grams of protein and 290 mg of calcium taste like in a juice box?** We're sending free samples to founding families before launch. [Claim your free sample](https://wonderade.us/claim). No commitment, just first access.

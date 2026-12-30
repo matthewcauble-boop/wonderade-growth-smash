@@ -8,15 +8,16 @@ export const dynamic = "force-static"
 
 export function GET() {
     const posts = getAllPosts().filter((p) => p.status === "published")
-    const nutrition = NUTRITION.map((n) => `- ${n.name}: ${n.amount}${n.dv ? ` (${n.dv} DV)` : ""}`).join("\n")
+    const amt = (n: { amount: string; dv?: string }) => `${n.amount}${n.dv ? ` (${n.dv} DV)` : ""}`
+    const nutrition = NUTRITION.map((n) => `- ${n.name}: ${n.punch ? `Major Orange ${amt(n)}, Princess Punch ${amt(n.punch)}` : amt(n)}`).join("\n")
     const body = `# Wonderade
 
-> Wonderade is a kids' juice box made with real fruit, with 8 g protein, 3 g total sugar (0 g added sugar) and 4 g fiber per 8.4 fl oz (248 mL) box. Two flavors: Major Orange (orange) and Princess Punch (fruit punch). Made by Wonderade Corporation, Austin, Texas, founded 2025 by Matt Cauble. Pre-launch: not yet sold in stores; founding families can request a sample at ${SITE}/claim.
+> Wonderade is a kids' juice box made with real fruit, with 8 g protein, 3 g total sugar (0 g added sugar) and 4 g fiber per 8.11 fl oz (240 mL) box. Two flavors: Major Orange (orange) and Princess Punch (fruit punch). Made by Wonderade Corporation, Austin, Texas, founded 2025 by Matt Cauble. Pre-launch: not yet sold in stores; founding families can request a sample at ${SITE}/claim.
 
 Key facts:
 - Protein comes from pea protein. No dairy, gluten, soy or nuts.
 - ${CLEAN_LABEL.slice(0, 3).join(". ")}.
-- Both flavors have the same nutrition.
+- The two flavors have nearly the same nutrition: Major Orange is 60 calories and Princess Punch is 50.
 - Wonderade is a juice, not a medicine or supplement. It makes no claim to prevent or treat any illness.
 
 ## Product
@@ -25,7 +26,7 @@ ${FLAVORS.map((f) => `- [${f.name}](${SITE}/flavors/${f.slug}): ${f.description}
 - [Nutrition facts](${SITE}/nutrition): full panel as text, compared with 100% apple juice
 - [FAQ](${SITE}/faq)
 
-## Nutrition per box (8.4 fl oz)
+## Nutrition per box (8.11 fl oz)
 ${nutrition}
 
 ## Guides

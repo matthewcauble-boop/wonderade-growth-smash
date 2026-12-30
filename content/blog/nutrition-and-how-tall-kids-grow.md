@@ -72,7 +72,7 @@ Everything else, the superfoods, the supplements with a basketball player on the
 
 Consider the afternoon. School's out, dinner's three hours away, and the kid wants something. That moment is a nutrition opportunity that almost always gets filled with sugar.
 
-We built Wonderade for exactly that slot: **8 grams of protein, 300 mg of calcium, vitamin D, and 3 grams of sugar** in a juice a kid asks for by name. One box covers a real share of a first grader's daily protein and a quarter of their calcium, at 3pm, without a negotiation.
+We built Wonderade for exactly that slot: **8 grams of protein, 290 mg of calcium, vitamin D, and 3 grams of sugar** in a juice a kid asks for by name. One box covers a real share of a first grader's daily protein and a quarter of their calcium, at 3pm, without a negotiation.
 
 To be clear: it supports normal growth the way a glass of milk does, by delivering the nutrients growth depends on. It doesn't change anybody's genes and it has not been studied for height. We'd rather tell you what the science says than what a poster says.
 
@@ -93,7 +93,7 @@ Yes, and it happens routinely when a child's nutrition is better than their pare
 Protein supplies the building material and raises IGF-1, the hormone that signals bone growth. Kids need about 0.95 g per kg of body weight a day. More than that doesn't add height; too little can subtract it.
 
 **Does Wonderade help kids grow?**
-Wonderade provides 8 g of protein, 300 mg of calcium, and vitamin D per box, the nutrients growth depends on, and supports normal growth as part of a healthy diet. It has not been studied for height and doesn't change a child's genetic range.
+Wonderade provides 8 g of protein, 290 mg of calcium, and vitamin D per box, the nutrients growth depends on, and supports normal growth as part of a healthy diet. It has not been studied for height and doesn't change a child's genetic range.
 
 ---
 

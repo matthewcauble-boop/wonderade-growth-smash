@@ -64,7 +64,7 @@ Here's what parents tell us: they know the list. The list isn't the problem. The
 
 For that kid, the most reliable delivery vehicle is the one they already accept. And the one almost every kid accepts is a juice box.
 
-That's the slot we built Wonderade for. Each box: **8 grams of protein, 300 mg of calcium (25% of the daily value), and vitamin D**, in a juice with 3 grams of sugar and no dairy, gluten, soy, or nuts. It replaces the three things milk was delivering, in a format that comes home empty.
+That's the slot we built Wonderade for. Each box: **8 grams of protein, 290 mg of calcium (20% of the daily value), and vitamin D**, in a juice with 3 grams of sugar and no dairy, gluten, soy, or nuts. It replaces the three things milk was delivering, in a format that comes home empty.
 
 We'll say the careful thing, because it's the true thing: Wonderade is not milk and hasn't been studied for growth. It carries the nutrients the milk research points to. That's the claim, and it's enough.
 

@@ -25,7 +25,7 @@ const FAQ = [
     },
     {
         question: "Does 100% juice have added sugar?",
-        answer: "Not by definition, but it has plenty of natural sugar: about 24 grams in 8.4 fl oz of apple juice and about 35 grams in grape juice, per USDA data.",
+        answer: "Not by definition, but it has plenty of natural sugar: about 24 grams in 8.11 fl oz of apple juice and about 35 grams in grape juice, per USDA data.",
     },
     {
         question: "Does Wonderade have added sugar?",
@@ -60,7 +60,7 @@ export default function NoAddedSugarPage() {
                         rows={[
                             ["No added sugar / No sugar added", "No sugar, syrup, honey or juice concentrate was added as a sweetener during processing.", "Low in sugar. The fruit's own sugar remains."],
                             ["Sugar free", "Less than 0.5 g of sugar per serving (FDA definition).", "Free of sweeteners. Non-sugar sweeteners may be used."],
-                            ["100% juice", "All of the drink is juice (it may be from concentrate).", "Low in sugar. 100% apple juice has about 24 g per 8.4 fl oz."],
+                            ["100% juice", "All of the drink is juice (it may be from concentrate).", "Low in sugar. 100% apple juice has about 24 g per 8.11 fl oz."],
                             ["Juice drink / juice beverage", "Contains some juice, plus water and usually other ingredients.", "Anything about sugar. Check the panel."],
                             ["Includes Added Sugars (panel line)", "Grams of sugar added during processing, including excess sugar from juice concentrates.", "Total sugar. That is the line above it."],
                         ]}
@@ -84,7 +84,7 @@ export default function NoAddedSugarPage() {
                     <p className="mt-3 text-lg">
                         Several drinks below have 0 grams of added sugar. Their total sugar still ranges from 0 to about 35 grams.
                     </p>
-                    <DrinksTable caption="Added vs total sugar per 8.4 fl oz" cols={["addedSugar", "sugar", "calories"]} />
+                    <DrinksTable caption="Added vs total sugar per 8.11 fl oz" cols={["addedSugar", "sugar", "calories"]} />
                 </Section>
 
                 <Section tone="cream">

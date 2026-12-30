@@ -99,8 +99,8 @@ export default async function FlavorPage({ params }: { params: Promise<Params> }
                                 <li><strong>8 g protein</strong> from pea protein</li>
                                 <li><strong>3 g total sugar, 0 g added sugar</strong></li>
                                 <li><strong>4 g fiber</strong></li>
-                                <li><strong>80% DV vitamin C</strong>, 25% DV calcium, 15% DV vitamin D</li>
-                                <li><strong>60 calories</strong></li>
+                                <li><strong>80% DV vitamin C</strong>, 50% DV vitamin B12, 25% DV zinc</li>
+                                <li><strong>{f.slug === "princess-punch" ? 50 : 60} calories</strong></li>
                             </ul>
                             <h3 className="mt-6 font-display text-xl font-extrabold text-[#374191]">Clean label</h3>
                             <ul className="mt-2 list-disc space-y-1 pl-6">

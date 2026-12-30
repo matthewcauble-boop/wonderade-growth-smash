@@ -29,7 +29,7 @@ const FAQ = [
     },
     {
         question: "How much protein is in Wonderade?",
-        answer: "8 grams per 8.4 fl oz box, from pea protein, with 3 g of total sugar and 0 g added sugar.",
+        answer: "8 grams per 8.11 fl oz box, from pea protein, with 3 g of total sugar and 0 g added sugar.",
     },
 ]
 
@@ -68,7 +68,7 @@ export default function ProteinJuiceBoxPage() {
                     <H2>What counts as a protein juice box</H2>
                     <p className="mt-3 text-lg">
                         Most juice boxes are juice, water and sometimes sugar. They carry almost no protein: 100% apple juice
-                        has less than 1 gram in an 8.4 fl oz serving, according to USDA FoodData Central. A protein juice box
+                        has less than 1 gram in an 8.11 fl oz serving, according to USDA FoodData Central. A protein juice box
                         adds a protein ingredient so the box carries a few grams or more, while still drinking like juice.
                     </p>
                     <p className="mt-3 text-lg">The protein usually comes from one of two places:</p>
@@ -106,10 +106,10 @@ export default function ProteinJuiceBoxPage() {
                 <Section>
                     <H2>Protein in kids&apos; drinks, compared</H2>
                     <p className="mt-3 text-lg">
-                        Same serving for every drink: 8.4 fl oz, the size of one Wonderade box. Milk is the classic protein
+                        Same serving for every drink: 8.11 fl oz, the size of one Wonderade box. Milk is the classic protein
                         drink, at about 8 grams a serving. Juice and fruit punch have close to none.
                     </p>
-                    <DrinksTable caption="Protein, sugar and calcium per 8.4 fl oz" cols={["protein", "sugar", "addedSugar", "calcium"]} includeWater={false} />
+                    <DrinksTable caption="Protein, sugar and calcium per 8.11 fl oz" cols={["protein", "sugar", "addedSugar", "calcium"]} includeWater={false} />
                 </Section>
 
                 <Section tone="cream">

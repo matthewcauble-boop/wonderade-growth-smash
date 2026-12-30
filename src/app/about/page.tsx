@@ -56,7 +56,7 @@ export default function AboutPage() {
                                     ))}
                                 </li>
                                 <li>
-                                    Nutrition per box: 60 calories, 8 g protein, 3 g total sugar (0 g added), 4 g fiber.{" "}
+                                    Nutrition per box: 50 to 60 calories, 8 g protein, 3 g total sugar (0 g added), 4 g fiber.{" "}
                                     <Link className="font-bold text-[#EF4B61] underline" href="/nutrition">Full nutrition facts</Link>
                                 </li>
                                 <li>Status: pre-launch; founding families can <Link className="font-bold text-[#EF4B61] underline" href="/claim">claim a free sample</Link></li>

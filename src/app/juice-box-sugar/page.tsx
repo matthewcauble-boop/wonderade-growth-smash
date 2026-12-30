@@ -10,14 +10,14 @@ import { articleJsonLd, faqJsonLd, pageMeta } from "@/lib/site"
 const PATH = "/juice-box-sugar"
 const TITLE = "How Much Sugar Is in a Juice Box? Kids' Drinks Compared"
 const DESC =
-    "Sugar per 8.4 fl oz in apple juice, grape juice, fruit punch, milk, chocolate milk and more, in grams and teaspoons, next to the AAP and AHA guidance for kids."
+    "Sugar per 8.11 fl oz in apple juice, grape juice, fruit punch, milk, chocolate milk and more, in grams and teaspoons, next to the AAP and AHA guidance for kids."
 
 export const metadata = pageMeta({ title: TITLE, description: DESC, path: PATH, type: "article" })
 
 const FAQ = [
     {
         question: "How much sugar is in a typical juice box?",
-        answer: "A 100% apple juice serving of 8.4 fl oz has about 24 grams of sugar (USDA). Grape juice has about 35 grams. Fruit punch drinks land around 28 grams, most of it added.",
+        answer: "A 100% apple juice serving of 8.11 fl oz has about 24 grams of sugar (USDA). Grape juice has about 35 grams. Fruit punch drinks land around 28 grams, most of it added.",
     },
     {
         question: "Does sugar in 100% juice count as added sugar?",
@@ -29,7 +29,7 @@ const FAQ = [
     },
     {
         question: "How much sugar is in Wonderade?",
-        answer: "3 grams of total sugar per 8.4 fl oz box, with 0 grams added.",
+        answer: "3 grams of total sugar per 8.11 fl oz box, with 0 grams added.",
     },
 ]
 
@@ -46,7 +46,7 @@ export default function JuiceBoxSugarPage() {
                     lede={
                         <p>
                             The quick way to compare kids&apos; drinks is the Total Sugars line, per serving. Below are the common
-                            ones side by side at the same 8.4 fl oz serving, in grams and in teaspoons, with the guidance pediatric
+                            ones side by side at the same 8.11 fl oz serving, in grams and in teaspoons, with the guidance pediatric
                             and heart groups give for kids.
                         </p>
                     }
@@ -54,7 +54,7 @@ export default function JuiceBoxSugarPage() {
 
                 <Section>
                     <H2>Sugar per serving, side by side</H2>
-                    <DrinksTable caption="Sugar per 8.4 fl oz serving" cols={["sugar", "addedSugar", "calories", "protein"]} />
+                    <DrinksTable caption="Sugar per 8.11 fl oz serving" cols={["sugar", "addedSugar", "calories", "protein"]} />
                 </Section>
 
                 <Section tone="cream">
@@ -64,7 +64,7 @@ export default function JuiceBoxSugarPage() {
                         something you can picture.
                     </p>
                     <DataTable
-                        caption="Total sugar in teaspoons, per 8.4 fl oz"
+                        caption="Total sugar in teaspoons, per 8.11 fl oz"
                         head={["Drink", "Total sugar", "About this many teaspoons"]}
                         rows={[
                             ["100% grape juice", "about 35 g", "9"],

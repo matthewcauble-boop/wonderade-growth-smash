@@ -89,7 +89,7 @@ Yes, if the nutrients milk provides come from elsewhere. The growth research poi
 It depends on the carton. Fortified soy milk is closest on protein (7 to 8 g); most almond and oat milks have 1 to 3 g. Check calcium and vitamin D fortification on the label; it varies a lot.
 
 **Does Wonderade replace milk?**
-It replaces the growth nutrients milk delivers, 8 g protein, 300 mg calcium, and vitamin D, in a dairy-free juice. It isn't milk and hasn't been studied for growth. It supports normal growth as part of a healthy diet.
+It replaces the growth nutrients milk delivers, 8 g protein, 290 mg calcium, and vitamin D, in a dairy-free juice. It isn't milk and hasn't been studied for growth. It supports normal growth as part of a healthy diet.
 
 ---
 
